@@ -8,7 +8,8 @@ npx skills add jubstuff/skills
 
 ## Available skills
 
-- `linear-walkthrough` - Reads a codebase, plans a teaching order, and writes a detailed `walkthrough.md` with source snippets and diagrams when helpful.
+- `codebase-walkthrough` - Reads a codebase, plans a teaching order, and writes a detailed `walkthrough.md` focused on implementation, architecture, and engineering onboarding.
+- `product-walkthrough` - Reads a repository with a product lens and writes `product-walkthrough.md` to explain features, modules, user-facing capabilities, and the overall product map.
 
 ## Repository layout
 
@@ -16,7 +17,9 @@ Each skill lives in its own folder and contains a `SKILL.md` file:
 
 ```text
 skills/
-  linear-walkthrough/
+  codebase-walkthrough/
+    SKILL.md
+  product-walkthrough/
     SKILL.md
 ```
 

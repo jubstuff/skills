@@ -1,11 +1,13 @@
 ---
-name: linear-walkthrough
-description: Read a repository, figure out the best teaching order for the code, and write a detailed `walkthrough.md` that explains how the system works from start to finish. Use this whenever the user asks for a repo walkthrough, codebase tour, architecture explainer, onboarding guide, linear explanation of how a project works, or wants a narrative read-through of a codebase with source snippets and diagrams.
+name: codebase-walkthrough
+description: Read a repository, figure out the best teaching order for the code, and write a detailed `walkthrough.md` that explains how the system works from start to finish. Use this whenever the user asks for a repo walkthrough, codebase tour, architecture explainer, engineering onboarding guide, linear explanation of how the code works, or wants a narrative read-through of a codebase with source snippets and diagrams.
 ---
 
-# Linear Walkthrough
+# Codebase Walkthrough
 
 Create a start-to-finish walkthrough of a repository for a new engineer who needs to understand how the code actually works.
+
+This skill is implementation-first. If the user mainly wants product onboarding, feature breadth, module discovery, or "how would someone use this product?", use `product-walkthrough` instead.
 
 ## Goal
 
@@ -85,3 +87,4 @@ Use this structure in `walkthrough.md`, adapting section names to fit the repo:
 - Do not use Mermaid just to make the document look richer.
 - Prefer a few well-chosen snippets over many long ones.
 - When behavior depends on configuration or conventions, point that out explicitly.
+- Do not turn this into a product tour unless the user explicitly asks for both code and product perspectives.
