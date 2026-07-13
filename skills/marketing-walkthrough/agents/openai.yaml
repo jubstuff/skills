@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Walkthrough"
+  short_description: "Build a reusable B2B SaaS messaging foundation"
+  default_prompt: "Use $marketing-walkthrough to analyze this B2B SaaS repository and create its evidence-backed marketing foundation."
