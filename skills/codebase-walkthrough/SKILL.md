@@ -1,6 +1,6 @@
 ---
 name: codebase-walkthrough
-description: Read a repository, figure out the best teaching order for the code, and write a detailed `walkthrough.md` that explains how the system works from start to finish. Use this whenever the user asks for a repo walkthrough, codebase tour, architecture explainer, engineering onboarding guide, linear explanation of how the code works, or wants a narrative read-through of a codebase with source snippets and diagrams.
+description: Read a repository, figure out the best teaching order for the code, and write a detailed `codebase-walkthrough.md` that explains how the system works from start to finish. Use this whenever the user asks for a repo walkthrough, codebase tour, architecture explainer, engineering onboarding guide, linear explanation of how the code works, or wants a narrative read-through of a codebase with source snippets and diagrams.
 ---
 
 # Codebase Walkthrough
@@ -11,7 +11,7 @@ This skill is implementation-first. If the user mainly wants product onboarding,
 
 ## Goal
 
-Write `walkthrough.md` in the target repository.
+Write `codebase-walkthrough.md` in the target repository.
 
 The walkthrough should be a teaching document, not a file inventory. It should explain the system in a deliberate reading order so someone can read top to bottom and build a correct mental model.
 
@@ -20,7 +20,7 @@ The walkthrough should be a teaching document, not a file inventory. It should e
 1. Read the codebase before outlining anything. Start with the files that define the runtime and shape of the project: package manifests, app entrypoints, bootstrapping code, routing, configuration, and top-level source directories.
 2. Follow the real execution path. Trace how control and data move through the code instead of guessing from file names.
 3. Build a short outline for the walkthrough before writing. Use the order that makes the system easiest to learn, not necessarily alphabetical or directory order.
-4. Write `walkthrough.md` in the repo root.
+4. Write `codebase-walkthrough.md` in the repo root.
 5. Add short code snippets from the source whenever they clarify a key contract, control flow, or abstraction. Quote the real code rather than paraphrasing it.
 6. Use Mermaid diagrams only when a flow, dependency chain, or state transition is genuinely easier to understand visually.
 7. Re-check the walkthrough against the source before finishing. If something is inferred rather than explicit, say that clearly.
@@ -50,7 +50,7 @@ The walkthrough should:
 
 ## Recommended Structure
 
-Use this structure in `walkthrough.md`, adapting section names to fit the repo:
+Use this structure in `codebase-walkthrough.md`, adapting section names to fit the repo:
 
 ```markdown
 # [Project Name] Walkthrough
